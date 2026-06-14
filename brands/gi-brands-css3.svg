@@ -1,0 +1,14 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<!-- Icon shape from Font Awesome Free 7.2.0 (https://fontawesome.com) - Icons: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). MODIFIED: restyled into glassmorphism for the Glass Icons set. Original (c) Fonticons, Inc. Glass styling: MIT. -->
+<defs>
+<linearGradient id="t_b-css3" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="var(--icon-color, #FB7185)" stop-opacity="0.18"/><stop offset="0.55" stop-color="var(--icon-color, #FB7185)" stop-opacity="0.42"/><stop offset="1" stop-color="var(--icon-color, #FB7185)" stop-opacity="0.72"/></linearGradient>
+<linearGradient id="g_b-css3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.92"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.65" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="h_b-css3" cx="0.3" cy="0.2" r="0.55"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="gw_b-css3" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="c_b-css3"><g transform="translate(48.00,48.00) scale(0.31250)"><path d="M480 32l-64 368-223.3 80-192.7-80 19.6-94.8 82 0-8 40.6 116.4 44.4 134.1-44.4 18.8-97.1-333.4 0 16-82 333.7 0 10.5-52.7-333.4 0 16.3-82 407.4 0z"/></g></clipPath>
+</defs>
+<g filter="url(#gw_b-css3)" opacity="0.45" transform="translate(0,7)"><g transform="translate(48.00,48.00) scale(0.31250)"><path d="M480 32l-64 368-223.3 80-192.7-80 19.6-94.8 82 0-8 40.6 116.4 44.4 134.1-44.4 18.8-97.1-333.4 0 16-82 333.7 0 10.5-52.7-333.4 0 16.3-82 407.4 0z" fill="var(--icon-color, #FB7185)"/></g></g>
+<g transform="translate(48.00,48.00) scale(0.31250)"><path d="M480 32l-64 368-223.3 80-192.7-80 19.6-94.8 82 0-8 40.6 116.4 44.4 134.1-44.4 18.8-97.1-333.4 0 16-82 333.7 0 10.5-52.7-333.4 0 16.3-82 407.4 0z" fill="#FFFFFF"/></g>
+<g transform="translate(48.00,48.00) scale(0.31250)" opacity="0.96"><path d="M480 32l-64 368-223.3 80-192.7-80 19.6-94.8 82 0-8 40.6 116.4 44.4 134.1-44.4 18.8-97.1-333.4 0 16-82 333.7 0 10.5-52.7-333.4 0 16.3-82 407.4 0z" fill="url(#t_b-css3)"/></g>
+<g clip-path="url(#c_b-css3)"><rect x="0" y="0" width="256" height="256" fill="url(#g_b-css3)"/><rect x="0" y="0" width="256" height="256" fill="url(#h_b-css3)"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<!-- Icon shape from Font Awesome Free 7.2.0 (https://fontawesome.com) - Icons: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). MODIFIED: restyled into glassmorphism for the Glass Icons set. Original (c) Fonticons, Inc. Glass styling: MIT. -->
+<defs>
+<linearGradient id="t_b-modx" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="var(--icon-color, #14B8A6)" stop-opacity="0.18"/><stop offset="0.55" stop-color="var(--icon-color, #14B8A6)" stop-opacity="0.42"/><stop offset="1" stop-color="var(--icon-color, #14B8A6)" stop-opacity="0.72"/></linearGradient>
+<linearGradient id="g_b-modx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.92"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.65" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="h_b-modx" cx="0.3" cy="0.2" r="0.55"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="gw_b-modx" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="c_b-modx"><g transform="translate(58.00,48.00) scale(0.31250)"><path d="M356 241.8l36.7 23.7 0 214.5-133-83.8 96.3-154.4zM440 75l-213.7 0-23 37.8 153.5 96.5 83.2-134.3zM351 217.8l-295.8-185.8 0 214.5 46 29 249.8-57.7zM97 294.2L8 437 221.7 437 346.7 236.5 97 294.2z"/></g></clipPath>
+</defs>
+<g filter="url(#gw_b-modx)" opacity="0.45" transform="translate(0,7)"><g transform="translate(58.00,48.00) scale(0.31250)"><path d="M356 241.8l36.7 23.7 0 214.5-133-83.8 96.3-154.4zM440 75l-213.7 0-23 37.8 153.5 96.5 83.2-134.3zM351 217.8l-295.8-185.8 0 214.5 46 29 249.8-57.7zM97 294.2L8 437 221.7 437 346.7 236.5 97 294.2z" fill="var(--icon-color, #14B8A6)"/></g></g>
+<g transform="translate(58.00,48.00) scale(0.31250)"><path d="M356 241.8l36.7 23.7 0 214.5-133-83.8 96.3-154.4zM440 75l-213.7 0-23 37.8 153.5 96.5 83.2-134.3zM351 217.8l-295.8-185.8 0 214.5 46 29 249.8-57.7zM97 294.2L8 437 221.7 437 346.7 236.5 97 294.2z" fill="#FFFFFF"/></g>
+<g transform="translate(58.00,48.00) scale(0.31250)" opacity="0.96"><path d="M356 241.8l36.7 23.7 0 214.5-133-83.8 96.3-154.4zM440 75l-213.7 0-23 37.8 153.5 96.5 83.2-134.3zM351 217.8l-295.8-185.8 0 214.5 46 29 249.8-57.7zM97 294.2L8 437 221.7 437 346.7 236.5 97 294.2z" fill="url(#t_b-modx)"/></g>
+<g clip-path="url(#c_b-modx)"><rect x="0" y="0" width="256" height="256" fill="url(#g_b-modx)"/><rect x="0" y="0" width="256" height="256" fill="url(#h_b-modx)"/></g>
+</svg>
