@@ -23,7 +23,6 @@ Android / iOS apps.
 - **Pure SVG** — no font file, no JS runtime, no build step required.
 - **Sensible defaults** — every icon ships with a pleasant default color (assigned
   deterministically from its name), so the set looks good out of the box.
-- **Reproducible** — the generator is included; tweak the style and rebuild the whole set.
 
 ---
 
@@ -34,8 +33,6 @@ glass-icons/
 ├── solid/        2,000 icons   gi-solid-<name>.svg
 ├── regular/        273 icons   gi-regular-<name>.svg
 ├── brands/         587 icons   gi-brands-<name>.svg
-├── gen_v3.py                   style template + generator core
-├── gen_v3_all.py              batch generator (rebuild the whole set)
 ├── _preview.png               sample grid
 ├── _recolor-demo.png          one icon shown in several colors
 └── README.md
@@ -224,22 +221,6 @@ the whole stack.
 
 ---
 
-## Customizing & rebuilding
-
-The full set is generated from the Font Awesome Free SVGs by the included scripts.
-
-1. Get the source glyphs (`@fortawesome/fontawesome-free`) and place its `svgs/` folder at
-   `package/svgs/` (so you have `package/svgs/{solid,regular,brands}/*.svg`).
-2. Adjust the look in `gen_v3.py` — frosted opacity, gradient stops, highlight strength, blur
-   radius, and the default color palette (`DEF`) all live in the template.
-3. Rebuild everything:
-
-   ```bash
-   python3 gen_v3_all.py    # writes ./glass-icons/{solid,regular,brands}/gi-*.svg
-   ```
-
----
-
 ## License & attribution
 
 **Important — please keep this attribution when you redistribute.**
@@ -262,8 +243,8 @@ please don't strip those comments, as Font Awesome asks.
 Font Awesome Free license summary: **Icons** — CC BY 4.0 · **Fonts** — SIL OFL 1.1 ·
 **Code** — MIT. See https://fontawesome.com/license/free.
 
-The glassmorphism styling and the generator scripts in this repository are released under the
-**MIT License** — you're free to use, modify, and redistribute them. If you publish this set,
+The glassmorphism styling in this repository is released under the
+**MIT License** — you're free to use, modify, and redistribute it. If you publish this set,
 add a `LICENSE` file with the MIT text plus your name/year, and keep this attribution section.
 
 ### Brand icons & trademarks (read before publishing `brands/`)
@@ -293,4 +274,4 @@ guidelines or consult a professional.
 
 - **Source glyphs:** [Font Awesome Free](https://fontawesome.com) by Fonticons, Inc.
 - **Style inspiration:** "Glassmorphism – Glass Icon set" (Figma Community).
-- **Glass treatment & tooling:** this project.
+- **Glass treatment:** this project.
