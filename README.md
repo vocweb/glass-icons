@@ -1,6 +1,6 @@
 # Glass Icons (`gi`)
 
-**A free, open-source frosted-glassmorphism icon set — 2,877 borderless, recolorable SVG icons.**
+**A free, open-source frosted-glassmorphism icon set — 2,894 borderless, recolorable SVG icons.**
 
 Glass Icons takes every icon in the Font Awesome **Free** collection and re-skins it in a soft
 frosted-glass style: translucent milky body, glossy top highlight, subtle colored glow, and a
@@ -15,7 +15,7 @@ Android / iOS apps.
 
 ## Features
 
-- **2,877 icons** — the full Font Awesome Free set (solid, regular, brands), plus a handful of
+- **2,894 icons** — the full Font Awesome Free set (solid, regular, brands), plus a handful of
   bespoke glyphs drawn in the same glass style.
 - **Borderless** — the icon *is* the glass object; nothing to clip or contain it.
 - **Recolorable with one value** — a single CSS variable (`--icon-color`) drives the entire
@@ -32,7 +32,7 @@ Android / iOS apps.
 ```
 glass-icons/
 ├── solid/        2,017 icons   gi-solid-<name>.svg
-├── regular/        273 icons   gi-regular-<name>.svg
+├── regular/        290 icons   gi-regular-<name>.svg
 ├── brands/         587 icons   gi-brands-<name>.svg
 ├── _preview.png               sample grid
 ├── _recolor-demo.png          one icon shown in several colors

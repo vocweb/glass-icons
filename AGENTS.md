@@ -8,7 +8,7 @@
 
 ## TL;DR for agents
 
-1. Glass Icons is a set of **2,860 static `.svg` files** — no package, no install, no JS runtime.
+1. Glass Icons is a set of **2,894 static `.svg` files** — no package, no install, no JS runtime.
 2. To add it: **copy the icon folders** the user needs (`solid/`, `regular/`, `brands/`) into the
    project's asset directory.
 3. To recolor an icon, you **must inline the SVG** and set one CSS variable: `--icon-color`.
@@ -31,8 +31,8 @@ There is **nothing to build or compile**. The `.svg` files are the deliverable.
 
 ```
 glass-icons/
-├── solid/     2,000 icons   gi-solid-<name>.svg
-├── regular/     273 icons   gi-regular-<name>.svg
+├── solid/     2,017 icons   gi-solid-<name>.svg
+├── regular/     290 icons   gi-regular-<name>.svg
 └── brands/      587 icons   gi-brands-<name>.svg
 ```
 
