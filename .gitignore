@@ -1,0 +1,8 @@
+# OS files
+.DS_Store
+
+# Unrelated project docs (kept locally, not part of Glass Icons)
+PRD.md
+
+# Local glyph generator (build tool, not published)
+_gen_lanternly.mjs
